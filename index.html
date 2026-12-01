@@ -212,7 +212,18 @@ p {
   margin-top: 24px;
 }
 
-.single-art {`r`n  display: block;`r`n  width: 100%;`r`n  aspect-ratio: 1 / 1;`r`n  object-fit: cover;`r`n  background: #1b171d;`r`n  border: 1px solid #46404a;`r`n}`r`n`r`n.single-card {
+.single-art {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  background: #1b171d;
+  border: 1px solid #46404a;
+}
+
+.single-card {
+  min-width: 0;
   display: flex;
   min-height: 180px;
   flex-direction: column;
