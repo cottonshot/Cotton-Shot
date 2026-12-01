@@ -52,11 +52,24 @@ header {
 }
 
 .logo {
-  color: var(--red);
-  font-size: 32px;
-  font-weight: 1000;
-  letter-spacing: -3px;
-  text-shadow: 2px 2px #444;
+  display: inline-flex;
+  align-items: center;
+}
+
+.logo img {
+  display: block;
+  width: min(180px, 34vw);
+  height: auto;
+  max-height: 76px;
+  object-fit: contain;
+}
+
+.hero-logo {
+  display: block;
+  width: min(760px, 88vw);
+  max-height: 56vh;
+  object-fit: contain;
+  filter: drop-shadow(0 12px 28px #000);
 }
 
 nav {
@@ -192,6 +205,44 @@ p {
   color: var(--red);
   margin-right: 18px;
 }
+
+.single-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.single-card {
+  display: flex;
+  min-height: 180px;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 22px;
+  padding: 22px;
+  background: linear-gradient(145deg, #1b171d, #101010 70%);
+  border: 1px solid #46404a;
+  transition: .2s;
+}
+
+.single-card:hover { border-color: var(--red); transform: translateY(-3px); }
+
+.single-number {
+  color: var(--red);
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.single-card h5 {
+  margin-top: 8px;
+  font-size: 19px;
+  line-height: 1.25;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.single-card .stream-link { align-self: flex-start; }
 
 .streaming {
   margin-top: 35px;
@@ -352,6 +403,8 @@ footer strong {
   .hero h1 { letter-spacing: -4px; }
   section { padding: 60px 7%; }
   .release, .contact-box { padding: 22px; }
+  .logo img { max-height: 58px; }
+  .hero-logo { width: min(680px, 94vw); }
 }
 </style>
 </head>
@@ -359,7 +412,9 @@ footer strong {
 <body>
 
 <header>
-  <div class="logo">COTTON SHOT</div>
+  <a class="logo" href="#home" aria-label="Cotton Shot home">
+    <img src="assets/cotton-shot-logo.png" alt="Cotton Shot band logo">
+  </a>
 
   <nav>
     <a href="#home">HOME</a>
@@ -373,7 +428,7 @@ footer strong {
 
 <div class="hero" id="home">
 
-  <h1>COTTON<br>SHOT</h1>
+  <img class="hero-logo" src="assets/cotton-shot-logo.png" alt="Cotton Shot">
 
   <h2>NO CLEAN EXIT.</h2>
 
@@ -460,18 +515,46 @@ footer strong {
 
   <div class="release">
 
-    <div class="release-tag">VOCAL RELEASES</div>
+    <div class="release-tag">VOCAL RELEASES / APPLE MUSIC</div>
 
     <h4>THE SINGLES</h4>
 
-    <p>
-      Vocal-driven Cotton Shot releases.
-      Individual singles, each with its own identity.
-    </p>
+    <p>Eight singles from the Cotton Shot playlist. Open any track in Apple Music.</p>
 
-    <p>
-      New music and releases will be announced here.
-    </p>
+    <div class="single-grid">
+      <article class="single-card">
+        <div><div class="single-number">SINGLE 01</div><h5>Ancient Technology</h5></div>
+        <a class="stream-link" href="https://music.apple.com/us/song/ancient-technology/6824341259" target="_blank" rel="noopener">PLAY ON APPLE MUSIC ↗</a>
+      </article>
+      <article class="single-card">
+        <div><div class="single-number">SINGLE 02</div><h5>I'm Buried Where the Bear Eats the Moon in the Old Lands</h5></div>
+        <a class="stream-link" href="https://music.apple.com/us/song/im-buried-where-the-bear-eats-the-moon-in-the-old-lands/1889161497" target="_blank" rel="noopener">PLAY ON APPLE MUSIC ↗</a>
+      </article>
+      <article class="single-card">
+        <div><div class="single-number">SINGLE 03</div><h5>Ryan Gosling is a Great Dancer</h5></div>
+        <a class="stream-link" href="https://music.apple.com/us/song/ryan-gosling-is-a-great-dancer/1891050719" target="_blank" rel="noopener">PLAY ON APPLE MUSIC ↗</a>
+      </article>
+      <article class="single-card">
+        <div><div class="single-number">SINGLE 04</div><h5>Mouth Breather</h5></div>
+        <a class="stream-link" href="https://music.apple.com/us/song/mouth-breather/1883848009" target="_blank" rel="noopener">PLAY ON APPLE MUSIC ↗</a>
+      </article>
+      <article class="single-card">
+        <div><div class="single-number">SINGLE 05</div><h5>We Were Promised Tomorrow</h5></div>
+        <a class="stream-link" href="https://music.apple.com/us/song/we-were-promised-tomorrow/1883527776" target="_blank" rel="noopener">PLAY ON APPLE MUSIC ↗</a>
+      </article>
+      <article class="single-card">
+        <div><div class="single-number">SINGLE 06</div><h5>Powered by Xanax and Marijuana</h5></div>
+        <a class="stream-link" href="https://music.apple.com/us/song/powered-by-xanax-and-marijuana/1889811085" target="_blank" rel="noopener">PLAY ON APPLE MUSIC ↗</a>
+      </article>
+      <article class="single-card">
+        <div><div class="single-number">SINGLE 07</div><h5>Where Actions Meet Determination</h5></div>
+        <a class="stream-link" href="https://music.apple.com/us/song/where-actions-meet-determination/1891255513" target="_blank" rel="noopener">PLAY ON APPLE MUSIC ↗</a>
+      </article>
+      <article class="single-card">
+        <div><div class="single-number">SINGLE 08</div><h5>More Means Movement</h5></div>
+        <a class="stream-link" href="https://music.apple.com/us/song/more-means-movement/6806040266" target="_blank" rel="noopener">PLAY ON APPLE MUSIC ↗</a>
+      </article>
+    </div>
 
   </div>
 
