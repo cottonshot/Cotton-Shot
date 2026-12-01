@@ -1,0 +1,573 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COTTON SHOT | NO CLEAN EXIT</title>
+<meta name="description" content="Cotton Shot. Pittsburgh hardcore, deathcore, grindcore. No Clean Exit.">
+
+<style>
+:root {
+  --red: #e12626;
+  --black: #090909;
+  --white: #f1f1f1;
+  --gray: #999;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--black);
+  color: var(--white);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #080808;
+  border-bottom: 3px solid var(--red);
+  padding: 18px 6%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo {
+  color: var(--red);
+  font-size: 32px;
+  font-weight: 1000;
+  letter-spacing: -3px;
+  text-shadow: 2px 2px #444;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+nav a {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  transition: .2s;
+}
+
+nav a:hover {
+  color: var(--red);
+}
+
+.hero {
+  min-height: 90vh;
+  padding: 100px 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(0deg, #090909, #09090999, #090909bb),
+    url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1800')
+    center/cover;
+  border-bottom: 5px solid var(--red);
+}
+
+.hero h1 {
+  font-size: clamp(70px, 15vw, 170px);
+  font-weight: 1000;
+  line-height: .85;
+  letter-spacing: -8px;
+  color: var(--red);
+  text-shadow: 5px 5px black;
+}
+
+.hero h2 {
+  margin-top: 35px;
+  font-size: clamp(20px, 4vw, 35px);
+  letter-spacing: 7px;
+}
+
+.hero p {
+  margin-top: 15px;
+  letter-spacing: 4px;
+  font-size: 13px;
+  color: #ccc;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 30px;
+  background: var(--red);
+  border: 2px solid var(--red);
+  font-weight: bold;
+  letter-spacing: 2px;
+  transition: .2s;
+}
+
+.button:hover {
+  background: transparent;
+  color: var(--red);
+}
+
+section {
+  padding: 90px 10%;
+  border-bottom: 1px solid #333;
+}
+
+.section-label {
+  color: var(--red);
+  font-weight: bold;
+  letter-spacing: 5px;
+  font-size: 13px;
+}
+
+h3 {
+  font-size: clamp(30px, 5vw, 55px);
+  font-weight: 1000;
+  line-height: 1.1;
+  margin: 15px 0 30px;
+  text-transform: uppercase;
+}
+
+p {
+  color: #aaa;
+  margin-bottom: 20px;
+  max-width: 800px;
+}
+
+.music-section {
+  background: linear-gradient(120deg, #151515, #090909);
+}
+
+.release {
+  border: 1px solid #444;
+  padding: 35px;
+  margin-top: 30px;
+  background: #111;
+}
+
+.release h4 {
+  font-size: 28px;
+  color: var(--red);
+  letter-spacing: 3px;
+}
+
+.track-list {
+  list-style: none;
+  margin-top: 25px;
+}
+
+.track-list li {
+  padding: 12px 0;
+  border-bottom: 1px solid #333;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.track-list li span {
+  color: var(--red);
+  margin-right: 15px;
+}
+
+.tour-section {
+  background: #101010;
+}
+
+.tour-box {
+  border-left: 5px solid var(--red);
+  padding: 30px;
+  background: #181818;
+}
+
+.tour-box ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.tour-box li {
+  padding: 12px 0;
+  border-bottom: 1px solid #333;
+  letter-spacing: 1px;
+}
+
+.tour-box li strong {
+  color: var(--red);
+}
+
+.about-section {
+  background:
+    linear-gradient(90deg, #080808, #151515);
+}
+
+.about-text {
+  font-size: 18px;
+  line-height: 2;
+}
+
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  margin-top: 35px;
+}
+
+.media-card {
+  min-height: 180px;
+  padding: 30px;
+  background: #161616;
+  border: 1px solid #333;
+  transition: .2s;
+}
+
+.media-card:hover {
+  border-color: var(--red);
+  transform: translateY(-4px);
+}
+
+.media-card h4 {
+  color: var(--red);
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.contact-section {
+  background: #111;
+}
+
+.contact-box {
+  border: 2px solid var(--red);
+  padding: 40px;
+  text-align: center;
+}
+
+.contact-box h4 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.socials {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.socials a {
+  border: 1px solid #555;
+  padding: 12px 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.socials a:hover {
+  background: var(--red);
+  border-color: var(--red);
+}
+
+footer {
+  background: #050505;
+  padding: 45px 20px;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #777;
+}
+
+footer strong {
+  color: var(--red);
+  font-size: 20px;
+}
+
+@media(max-width: 700px) {
+  header {
+    justify-content: center;
+  }
+
+  nav {
+    justify-content: center;
+  }
+
+  .hero h1 {
+    letter-spacing: -4px;
+  }
+
+  section {
+    padding: 65px 7%;
+  }
+
+  .release,
+  .contact-box {
+    padding: 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">COTTON SHOT</div>
+
+  <nav>
+    <a href="#home">HOME</a>
+    <a href="#music">MUSIC</a>
+    <a href="#tour">TOUR</a>
+    <a href="#about">ABOUT</a>
+    <a href="#media">MEDIA</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+</header>
+
+<div class="hero" id="home">
+  <h1>COTTON<br>SHOT</h1>
+
+  <h2>NO CLEAN EXIT.</h2>
+
+  <p>PITTSBURGH, PENNSYLVANIA</p>
+
+  <p>HARDCORE / DEATHCORE / GRINDCORE</p>
+
+  <a class="button" href="#music">ENTER THE NOISE</a>
+</div>
+
+<section class="music-section" id="music">
+
+  <div class="section-label">01 / THE SOUND</div>
+
+  <h3>NO CLEAN EXIT</h3>
+
+  <p>
+    Seven tracks. No compromises.
+    No clean exit.
+  </p>
+
+  <p>
+    Uncompromising heavy music from Pittsburgh,
+    Pennsylvania. Built on aggression, groove,
+    dissonance and relentless intensity.
+  </p>
+
+  <div class="release">
+
+    <h4>NO CLEAN EXIT</h4>
+
+    <p>DEMO / EP</p>
+
+    <p>
+      Seven tracks of chaos.
+      Release and streaming links coming soon.
+    </p>
+
+    <ul class="track-list">
+      <li><span>01</span> TRACK ONE</li>
+      <li><span>02</span> TRACK TWO</li>
+      <li><span>03</span> TRACK THREE</li>
+      <li><span>04</span> TRACK FOUR</li>
+      <li><span>05</span> TRACK FIVE</li>
+      <li><span>06</span> TRACK SIX</li>
+      <li><span>07</span> TRACK SEVEN</li>
+    </ul>
+
+  </div>
+
+</section>
+
+<section class="tour-section" id="tour">
+
+  <div class="section-label">02 / THE ROAD</div>
+
+  <h3>FALL 2027</h3>
+
+  <p>
+    PITTSBURGH TO THE EAST COAST AND BEYOND.
+  </p>
+
+  <div class="tour-box">
+
+    <h3>NO CLEAN EXIT TOUR</h3>
+
+    <p>
+      Fall 2027. The road is calling.
+      Dates, venues and local support coming soon.
+    </p>
+
+    <ul>
+      <li><strong>PITTSBURGH, PA</strong> / TOUR START</li>
+      <li><strong>NEW YORK CITY</strong> / NYC RUN</li>
+      <li><strong>PHILADELPHIA, PA</strong></li>
+      <li><strong>BALTIMORE, MD</strong></li>
+      <li><strong>WASHINGTON, DC</strong></li>
+      <li><strong>RICHMOND, VA</strong></li>
+      <li><strong>THE SOUTHEAST</strong></li>
+      <li><strong>THE MIDWEST</strong></li>
+    </ul>
+
+    <p>
+      OFFICIAL DATES AND VENUES TO BE ANNOUNCED.
+    </p>
+
+  </div>
+
+</section>
+
+<section class="about-section" id="about">
+
+  <div class="section-label">03 / THE PROJECT</div>
+
+  <h3>BUILT FROM THE UNDERGROUND.</h3>
+
+  <p class="about-text">
+    Cotton Shot is a Pittsburgh-based heavy music
+    project blending hardcore, deathcore, grindcore,
+    chaotic riffs, crushing grooves and relentless
+    aggression.
+
+    Rooted in DIY culture, the Pittsburgh underground
+    and a refusal to quit, Cotton Shot exists to push
+    boundaries without losing the raw spirit that
+    makes heavy music matter.
+
+    No gimmicks. No compromises.
+    No clean exit.
+  </p>
+
+  <h3>BUILT ON PERSEVERANCE.</h3>
+
+  <p>
+    This project is about surviving, creating and
+    making noise regardless of what life throws
+    your way.
+  </p>
+
+</section>
+
+<section id="media">
+
+  <div class="section-label">04 / MEDIA</div>
+
+  <h3>NOISE. VIDEO. CHAOS.</h3>
+
+  <p>
+    Music videos, drum covers, live footage,
+    studio sessions and behind-the-scenes content.
+  </p>
+
+  <div class="media-grid">
+
+    <div class="media-card">
+      <h4>VIDEOS</h4>
+      <p>
+        Music videos and performance footage
+        coming soon.
+      </p>
+    </div>
+
+    <div class="media-card">
+      <h4>LIVE</h4>
+      <p>
+        Live footage from the stage
+        and the underground.
+      </p>
+    </div>
+
+    <div class="media-card">
+      <h4>STUDIO</h4>
+      <p>
+        Behind the music.
+        Behind the noise.
+      </p>
+    </div>
+
+    <div class="media-card">
+      <h4>DRUMS</h4>
+      <p>
+        Drum covers, performances
+        and heavy hitting.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<section class="contact-section" id="contact">
+
+  <div class="section-label">05 / GET INVOLVED</div>
+
+  <h3>BOOKING / CONTACT</h3>
+
+  <div class="contact-box">
+
+    <h4>BRING COTTON SHOT TO YOUR CITY.</h4>
+
+    <p>
+      Promoters, venues, bands, booking agents
+      and collaborators.
+    </p>
+
+    <p>
+      Booking and contact information
+      coming soon.
+    </p>
+
+    <div class="socials">
+
+      <a href="https://www.instagram.com/"
+         target="_blank">INSTAGRAM</a>
+
+      <a href="https://www.facebook.com/"
+         target="_blank">FACEBOOK</a>
+
+      <a href="https://www.youtube.com/"
+         target="_blank">YOUTUBE</a>
+
+      <a href="https://www.tiktok.com/"
+         target="_blank">TIKTOK</a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<footer>
+
+  <strong>COTTON SHOT</strong>
+
+  <p>
+    PITTSBURGH, PENNSYLVANIA
+  </p>
+
+  <p>
+    NO CLEAN EXIT.
+  </p>
+
+  <p>
+    &copy; 2026 COTTON SHOT
+  </p>
+
+</footer>
+
+</body>
+</html>
