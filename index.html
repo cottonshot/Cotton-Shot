@@ -359,6 +359,77 @@ p {
   margin-bottom: 10px;
 }
 
+
+/* MERCH / monochrome previews */
+.merch-section { background: #0b0b0b; }
+.merch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  margin-top: 34px;
+}
+.merch-card {
+  background: #111;
+  border: 1px solid #444;
+  padding: 20px;
+  text-align: center;
+}
+.merch-card h4 {
+  color: #f1f1f1;
+  font-size: 19px;
+  letter-spacing: 1px;
+  margin: 18px 0 8px;
+  text-transform: uppercase;
+}
+.merch-card p { font-size: 13px; margin: 0 auto; }
+.shirt-stage {
+  min-height: 270px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e7e7e7;
+  padding: 18px;
+}
+.shirt {
+  position: relative;
+  width: 178px;
+  height: 218px;
+  background: #090909;
+  color: #f4f4f4;
+  clip-path: polygon(25% 5%, 39% 0, 44% 8%, 56% 8%, 61% 0, 75% 5%, 100% 22%, 87% 48%, 76% 41%, 76% 100%, 24% 100%, 24% 41%, 13% 48%, 0 22%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 35px 25px;
+  filter: drop-shadow(0 8px 8px #777);
+}
+.shirt-design {
+  width: 100%;
+  color: #f4f4f4;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-weight: 900;
+  font-size: 18px;
+  line-height: 1.05;
+  letter-spacing: .5px;
+  text-align: center;
+  text-transform: uppercase;
+  text-shadow: 1px 1px #777;
+}
+.shirt-design .small-mark {
+  display: block;
+  margin-top: 12px;
+  font-family: Arial, sans-serif;
+  font-size: 8px;
+  letter-spacing: 2px;
+}
+.merch-note {
+  color: #888;
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-top: 14px;
+}
+
 .contact-section { background: #111; }
 
 .contact-box {
@@ -431,6 +502,7 @@ footer strong {
     <a href="#music">MUSIC</a>
     <a href="#tour">TOUR</a>
     <a href="#about">BAND</a>
+    <a href="#merch">MERCH</a>
     <a href="#media">MEDIA</a>
     <a href="#contact">CONTACT</a>
   </nav>
@@ -664,6 +736,49 @@ footer strong {
     More announcements coming soon.
   </p>
 
+</section>
+
+
+<section class="merch-section" id="merch">
+  <div class="section-label" style="color:#ddd;">05 / MERCH</div>
+  <h3>WEAR THE NOISE.</h3>
+  <p>Three monochrome Cotton Shot shirt concepts. Black, white and gray. No extra colors, no filler.</p>
+
+  <div class="merch-grid">
+    <article class="merch-card">
+      <div class="shirt-stage">
+        <div class="shirt" aria-label="Black shirt preview for We Were Promised Tomorrow">
+          <div class="shirt-design">WE WERE<br>PROMISED<br>TOMORROW<span class="small-mark">Ⓐ</span></div>
+        </div>
+      </div>
+      <h4>We Were Promised Tomorrow</h4>
+      <p>Back print concept with the anarchy symbol on the left sleeve.</p>
+      <div class="merch-note">Black shirt / white print</div>
+    </article>
+
+    <article class="merch-card">
+      <div class="shirt-stage">
+        <div class="shirt" aria-label="Black shirt preview for Endurance Is Not Forgiveness">
+          <div class="shirt-design">ENDURANCE<br>IS NOT<br>FORGIVENESS<span class="small-mark">COTTON SHOT</span></div>
+        </div>
+      </div>
+      <h4>Endurance Is Not Forgiveness</h4>
+      <p>Front statement print with a restrained Cotton Shot mark.</p>
+      <div class="merch-note">Black shirt / white print</div>
+    </article>
+
+    <article class="merch-card">
+      <div class="shirt-stage">
+        <div class="shirt" aria-label="Black shirt preview for Where Are the Gods Now">
+          <div class="shirt-design">WHERE ARE<br>THE GODS<br>NOW?<span class="small-mark">†</span></div>
+        </div>
+      </div>
+      <h4>Where Are the Gods Now?</h4>
+      <p>Front statement print with an upside-down cross on the sleeve.</p>
+      <div class="merch-note">Black shirt / white print</div>
+    </article>
+  </div>
+  <p class="merch-note" style="margin-top:24px;">Preview mockups for the website. Final print artwork can replace these previews when the original image files are available.</p>
 </section>
 
 <section id="media">
