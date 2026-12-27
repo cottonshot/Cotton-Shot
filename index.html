@@ -360,58 +360,34 @@ p {
 }
 
 
-/* MERCH / monochrome previews */
+/* MERCH / approved shirt artwork */
 .merch-section { background: #0b0b0b; }
 .merch-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 22px;
   margin-top: 34px;
+  align-items: start;
 }
 .merch-card {
   background: #111;
   border: 1px solid #444;
-  padding: 20px;
+  padding: 14px;
   text-align: center;
 }
 .merch-card h4 {
   color: #f1f1f1;
-  font-size: 19px;
+  font-size: 18px;
   letter-spacing: 1px;
-  margin: 18px 0 8px;
+  margin: 14px 0 4px;
   text-transform: uppercase;
 }
-.merch-card p { font-size: 13px; margin: 0 auto; }
-.merch-detail {
-  min-height: 190px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  padding: 28px;
-  background: #080808;
-  border: 1px solid #555;
-  color: #eee;
-  text-align: center;
-}
-.merch-detail strong {
-  font-size: 14px;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-}
-.merch-detail span {
+.merch-art {
   display: block;
-  margin-top: 14px;
-  color: #999;
-  font-size: 12px;
-  letter-spacing: 1px;
-}
-.merch-note {
-  color: #888;
-  font-size: 11px;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-  margin-top: 14px;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background: #eee;
 }
 
 .contact-section { background: #111; }
@@ -726,37 +702,29 @@ footer strong {
 <section class="merch-section" id="merch">
   <div class="section-label" style="color:#ddd;">05 / MERCH</div>
   <h3>WEAR THE NOISE.</h3>
-  <p>Three Cotton Shot designs. The previews have been removed until the approved artwork is in place. No substitute graphics.</p>
-
+  <p>Five Cotton Shot shirt designs. Front, back and sleeve details shown in the original mockups.</p>
   <div class="merch-grid">
     <article class="merch-card">
-      <div class="merch-detail">
-        <strong>WE WERE PROMISED TOMORROW</strong>
-        <span>OG Cotton Shot logo on the front. Distressed title on the back. Anarchy symbol on the left sleeve.</span>
-      </div>
-      <h4>We Were Promised Tomorrow</h4>
-      <p>Black-and-white design. Original layout, not a text-only shirt mockup.</p>
-    </article>
-
-    <article class="merch-card">
-      <div class="merch-detail">
-        <strong>ENDURANCE IS NOT FORGIVENESS</strong>
-        <span>Main statement on the front. Small Cotton Shot mark at the lower-right. Cotton Shot across the back.</span>
-      </div>
-      <h4>Endurance Is Not Forgiveness</h4>
-      <p>Monochrome artwork with the approved front-and-back placement.</p>
-    </article>
-
-    <article class="merch-card">
-      <div class="merch-detail">
-        <strong>WHERE ARE THE GODS NOW?</strong>
-        <span>Use the supplied front artwork. Upside-down cross on the sleeve.</span>
-      </div>
+      <img class="merch-art" src="assets/where-are-the-gods-now.webp" alt="Where Are the Gods Now? Cotton Shot shirt, front and back">
       <h4>Where Are the Gods Now?</h4>
-      <p>Black, white and gray only. Sleeve detail stays part of the design.</p>
+    </article>
+    <article class="merch-card">
+      <img class="merch-art" src="assets/we-were-promised-tomorrow.webp" alt="We Were Promised Tomorrow Cotton Shot shirt, front, back and left sleeve">
+      <h4>We Were Promised Tomorrow</h4>
+    </article>
+    <article class="merch-card">
+      <img class="merch-art" src="assets/endurance-is-not-forgiveness.webp" alt="Endurance Is Not Forgiveness Cotton Shot shirt, front and back">
+      <h4>Endurance Is Not Forgiveness</h4>
+    </article>
+    <article class="merch-card">
+      <img class="merch-art" src="assets/get-pissed-destroy.webp" alt="Get Pissed, Destroy Cotton Shot shirt, front and back">
+      <h4>Get Pissed, Destroy</h4>
+    </article>
+    <article class="merch-card">
+      <img class="merch-art" src="assets/saviors-of-the-surveillance-age.webp" alt="We Are the Saviors of the Surveillance Age Cotton Shot shirt, front and back">
+      <h4>We Are the Saviors of the Surveillance Age</h4>
     </article>
   </div>
-  <p class="merch-note" style="margin-top:24px;">Artwork previews will appear here when the exact approved image files are available.</p>
 </section>
 
 <section id="media">
